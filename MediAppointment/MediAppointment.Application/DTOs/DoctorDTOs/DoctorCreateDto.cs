@@ -1,0 +1,12 @@
+namespace MediAppointment.Application.DTOs
+{
+    public class DoctorCreateDto
+    {
+        public string FullName { get; set; } = default!;
+        public bool? Gender { get; set; }
+        public DateTime? DateOfBirth { get; set; }
+        public string Email { get; set; } = default!;   
+        public string PhoneNumber { get; set; } = default!;
+        public List<Guid> Departments { get; set; } = new List<Guid>();
+    }
+}
